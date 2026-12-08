@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+ai_court/storage/transcripts/*.json
+ai_court/storage/transcripts/*.md
+ai_court/storage/cases/*.json
+ai_court/storage/uploaded_cases/*
+!ai_court/storage/uploaded_cases/.gitkeep
+ai_court/storage/parsed_cases/*.json

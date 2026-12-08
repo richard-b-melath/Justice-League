@@ -1,0 +1,324 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-parchment: var(--parchment);
+  --color-prosecution: var(--prosecution);
+  --color-defense: var(--defense);
+  --color-judge: var(--judge);
+
+  --font-serif: "Cinzel", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-pixel: "Press Start 2P", "Courier New", monospace;
+
+  --shadow-gold: 0 8px 40px -8px color-mix(in oklab, var(--gold) 35%, transparent);
+  --shadow-gold-soft: 0 12px 60px -12px color-mix(in oklab, var(--gold) 18%, transparent);
+  --shadow-elevated: 0 24px 60px -20px oklch(0 0 0 / 0.6), 0 2px 8px oklch(0 0 0 / 0.4);
+
+  --gradient-gold: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 60%, oklch(0.55 0.1 75) 100%);
+  --gradient-dark: linear-gradient(180deg, oklch(0.14 0.02 250) 0%, oklch(0.08 0.015 245) 100%);
+  --gradient-overlay: linear-gradient(180deg, oklch(0 0 0 / 0.35) 0%, oklch(0.07 0.015 245 / 0.96) 100%);
+
+  --animate-fade-in: fade-in 0.6s ease-out;
+  --animate-fade-in-up: fade-in-up 0.7s ease-out;
+  --animate-scale-in: scale-in 0.4s ease-out;
+  --animate-glow-pulse: glow-pulse 2.5s ease-in-out infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-gavel: gavel 0.8s ease-out;
+  --animate-shimmer: shimmer 3s linear infinite;
+  --animate-bounce-soft: bounce-soft 1.6s ease-in-out infinite;
+  --animate-wiggle: wiggle 0.4s ease-in-out;
+  --animate-coin: coin 1.2s linear infinite;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px color-mix(in oklab, var(--gold) 30%, transparent); }
+  50% { box-shadow: 0 0 50px color-mix(in oklab, var(--gold) 60%, transparent); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); opacity: 0.4; }
+  50% { transform: translateY(-30px) translateX(10px); opacity: 0.8; }
+}
+@keyframes gavel {
+  0% { transform: rotate(-45deg) translateY(-40px); opacity: 0; }
+  60% { transform: rotate(20deg) translateY(0); opacity: 1; }
+  80% { transform: rotate(-10deg); }
+  100% { transform: rotate(0deg); opacity: 1; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes bounce-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+}
+@keyframes coin {
+  0%, 100% { transform: rotateY(0deg); }
+  50% { transform: rotateY(180deg); }
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Premium obsidian + champagne palette */
+  --background: oklch(0.11 0.012 250);         /* deep obsidian navy */
+  --foreground: oklch(0.95 0.012 85);          /* warm ivory */
+  --card: oklch(0.155 0.015 250);              /* elevated navy */
+  --card-foreground: oklch(0.95 0.012 85);
+  --popover: oklch(0.13 0.014 250);
+  --popover-foreground: oklch(0.95 0.012 85);
+
+  --primary: oklch(0.82 0.11 85);              /* champagne gold */
+  --primary-foreground: oklch(0.13 0.015 250);
+  --secondary: oklch(0.2 0.015 250);
+  --secondary-foreground: oklch(0.95 0.012 85);
+  --muted: oklch(0.18 0.013 250);
+  --muted-foreground: oklch(0.68 0.018 240);
+  --accent: oklch(0.24 0.02 250);
+  --accent-foreground: oklch(0.95 0.012 85);
+  --destructive: oklch(0.58 0.18 22);
+  --destructive-foreground: oklch(0.97 0.008 80);
+
+  --border: oklch(0.26 0.018 245);
+  --input: oklch(0.2 0.015 250);
+  --ring: oklch(0.82 0.11 85);
+
+  --gold: oklch(0.78 0.1 82);                  /* refined champagne */
+  --gold-bright: oklch(0.9 0.09 90);           /* soft luminous */
+  --parchment: oklch(0.95 0.018 85);
+  --prosecution: oklch(0.62 0.16 22);          /* burgundy */
+  --defense: oklch(0.6 0.12 245);              /* steel blue */
+  --judge: oklch(0.82 0.11 85);                /* champagne */
+}
+
+.dark { /* same — app is always dark */ }
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, oklch(0.22 0.04 245 / 0.55), transparent 60%),
+      radial-gradient(ellipse 60% 40% at 50% 110%, oklch(0.18 0.05 85 / 0.25), transparent 60%),
+      radial-gradient(ellipse at bottom, oklch(0.08 0.012 250 / 0.9), transparent 70%);
+    background-attachment: fixed;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4, .font-serif { font-family: var(--font-serif); letter-spacing: 0.015em; font-weight: 500; }
+}
+
+@layer utilities {
+  .text-gold { color: var(--gold); }
+  .text-gold-bright { color: var(--gold-bright); }
+  .bg-gold { background-color: var(--gold); }
+  .border-gold { border-color: var(--gold); }
+  .gradient-gold { background-image: var(--gradient-gold); }
+  .gradient-overlay { background-image: var(--gradient-overlay); }
+  .shadow-gold { box-shadow: var(--shadow-gold); }
+  .shadow-gold-soft { box-shadow: var(--shadow-gold-soft); }
+
+  .text-shimmer {
+    background: linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 50%, var(--gold) 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 3s linear infinite;
+  }
+
+  .parchment-card {
+    background:
+      linear-gradient(135deg, oklch(0.17 0.018 250 / 0.9), oklch(0.13 0.015 250 / 0.95)),
+      radial-gradient(circle at 0% 0%, color-mix(in oklab, var(--gold) 8%, transparent), transparent 50%);
+    border: 1px solid color-mix(in oklab, var(--gold) 18%, transparent);
+    box-shadow: var(--shadow-elevated), inset 0 1px 0 color-mix(in oklab, var(--gold) 12%, transparent);
+    backdrop-filter: blur(8px);
+  }
+
+  /* ===== GAME UI ===== */
+  .font-pixel { font-family: var(--font-pixel); letter-spacing: 0; }
+
+  /* Chunky 3D game button: hard offset shadow, presses down on click */
+  .btn-game {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.5rem;
+    font-family: var(--font-pixel);
+    font-size: 11px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--primary-foreground);
+    background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 55%, oklch(0.6 0.1 78) 100%);
+    border: 3px solid oklch(0.18 0.02 250);
+    border-radius: 6px;
+    box-shadow:
+      inset 0 2px 0 oklch(1 0 0 / 0.45),
+      inset 0 -3px 0 oklch(0 0 0 / 0.2),
+      0 6px 0 oklch(0.18 0.02 250),
+      0 6px 0 1px oklch(0.18 0.02 250),
+      0 8px 18px oklch(0 0 0 / 0.5);
+    transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.2s ease;
+    cursor: pointer;
+    text-shadow: 0 1px 0 oklch(1 0 0 / 0.3);
+  }
+  .btn-game:hover { filter: brightness(1.08) saturate(1.1); }
+  .btn-game:active {
+    transform: translateY(6px);
+    box-shadow:
+      inset 0 2px 0 oklch(1 0 0 / 0.3),
+      inset 0 -2px 0 oklch(0 0 0 / 0.2),
+      0 0 0 oklch(0.18 0.02 250),
+      0 0 0 1px oklch(0.18 0.02 250),
+      0 2px 6px oklch(0 0 0 / 0.4);
+  }
+  .btn-game:disabled { opacity: 0.55; cursor: not-allowed; transform: none; filter: grayscale(0.4); }
+
+  .btn-game-blue {
+    background: linear-gradient(180deg, oklch(0.78 0.14 245) 0%, oklch(0.55 0.16 245) 55%, oklch(0.4 0.14 245) 100%);
+    color: oklch(0.98 0.01 245);
+  }
+  .btn-game-red {
+    background: linear-gradient(180deg, oklch(0.75 0.18 25) 0%, oklch(0.55 0.2 25) 55%, oklch(0.4 0.18 25) 100%);
+    color: oklch(0.98 0.01 25);
+  }
+  .btn-game-ghost {
+    background: linear-gradient(180deg, oklch(0.28 0.02 250) 0%, oklch(0.2 0.015 250) 55%, oklch(0.14 0.012 250) 100%);
+    color: var(--gold);
+  }
+
+  /* Pixel-tile card: thick border + hard offset shadow */
+  .game-card {
+    background:
+      linear-gradient(180deg, oklch(0.2 0.02 250) 0%, oklch(0.13 0.015 250) 100%);
+    border: 3px solid var(--gold);
+    border-radius: 10px;
+    box-shadow:
+      inset 0 2px 0 oklch(1 0 0 / 0.08),
+      inset 0 0 0 2px oklch(0.1 0.02 250),
+      6px 6px 0 oklch(0.18 0.02 250),
+      6px 6px 0 1px oklch(0 0 0 / 0.6),
+      0 12px 30px oklch(0 0 0 / 0.5);
+  }
+
+  /* Game input/textarea */
+  .input-game {
+    width: 100%;
+    background: oklch(0.08 0.012 250);
+    color: var(--foreground);
+    border: 3px solid var(--gold);
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    font-family: var(--font-pixel);
+    font-size: 11px;
+    line-height: 1.6;
+    box-shadow:
+      inset 0 0 0 2px oklch(0.05 0.01 250),
+      inset 0 3px 8px oklch(0 0 0 / 0.5),
+      4px 4px 0 oklch(0.18 0.02 250);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .input-game::placeholder { color: oklch(0.55 0.02 250); }
+  .input-game:focus {
+    outline: none;
+    border-color: var(--gold-bright);
+    box-shadow:
+      inset 0 0 0 2px oklch(0.05 0.01 250),
+      inset 0 3px 8px oklch(0 0 0 / 0.5),
+      4px 4px 0 oklch(0.18 0.02 250),
+      0 0 0 4px color-mix(in oklab, var(--gold) 25%, transparent);
+  }
+
+  /* Coin / badge */
+  .coin {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 999px;
+    background: radial-gradient(circle at 35% 30%, var(--gold-bright), var(--gold) 60%, oklch(0.5 0.1 78));
+    border: 2px solid oklch(0.18 0.02 250);
+    box-shadow: 0 3px 0 oklch(0.18 0.02 250), inset 0 1px 0 oklch(1 0 0 / 0.5);
+    color: var(--primary-foreground);
+    font-family: var(--font-pixel);
+    font-size: 10px;
+  }
+
+  /* Pixel HUD progress bar */
+  .hud-bar {
+    height: 14px;
+    background: oklch(0.08 0.012 250);
+    border: 2px solid oklch(0.18 0.02 250);
+    border-radius: 4px;
+    box-shadow: inset 0 2px 4px oklch(0 0 0 / 0.6);
+    overflow: hidden;
+    position: relative;
+  }
+  .hud-bar > span {
+    display: block;
+    height: 100%;
+    background:
+      repeating-linear-gradient(45deg, oklch(1 0 0 / 0.15) 0 6px, transparent 6px 12px),
+      linear-gradient(180deg, var(--gold-bright), var(--gold));
+    box-shadow: inset 0 1px 0 oklch(1 0 0 / 0.4);
+    transition: width 0.5s ease;
+  }
+
+  .shadow-elevated { box-shadow: var(--shadow-elevated); }
+
+  .hairline {
+    background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--gold) 40%, transparent), transparent);
+  }
+}

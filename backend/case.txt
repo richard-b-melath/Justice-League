@@ -1,0 +1,111 @@
+CASE SCENE DOCUMENT
+
+--------------------------------------------------
+Title:
+State vs Neeraj Sharma
+
+--------------------------------------------------
+Jurisdiction:
+India, Maharashtra, Sessions Court
+
+--------------------------------------------------
+Case Type:
+Criminal
+
+--------------------------------------------------
+Scene:
+On 3 January 2026 at approximately 8:15 PM, an incident occurred inside a retail electronics store in Mumbai. The complainant, Rohit Verma, alleges that the accused, Neeraj Sharma, physically assaulted him during a dispute over a refund for a defective mobile phone.
+
+According to the complainant, the accused, who was the store manager, refused to process the refund and became aggressive during the argument. The complainant states that the accused grabbed him by the collar and pushed him to the ground, causing injuries to his arm and shoulder.
+
+The accused, however, claims that the complainant was behaving aggressively, shouting loudly, and creating a disturbance in the store. The accused states that the complainant attempted to damage store property and moved toward him in a threatening manner, forcing him to restrain the complainant in self-defense.
+
+--------------------------------------------------
+Parties:
+
+Rohit Verma - Complainant - 35 - Marketing Executive  
+Neeraj Sharma - Accused - 40 - Store Manager  
+
+--------------------------------------------------
+Evidence:
+
+1. CCTV Footage (Store Interior)
+   Description: Shows verbal altercation escalating into physical contact.
+   Notes: Camera angle partially blocked by shelves.
+
+2. Medical Report (Complainant)
+   Description: Minor bruising on arm and shoulder.
+   Supports: Prosecution
+
+3. Store Incident Log
+   Description: Written by store employee stating complainant was shouting and behaving aggressively.
+   Supports: Defense
+
+4. Witness Statement - Store Employee
+   Description: Claims complainant initiated aggressive behavior and moved toward accused.
+   Supports: Defense
+
+5. Witness Statement - Customer
+   Description: Claims accused used unnecessary force and pushed complainant first.
+   Supports: Prosecution
+
+--------------------------------------------------
+Witnesses:
+
+1. Store Employee
+   Type: Internal staff
+   Bias: Likely biased toward accused
+   Key Statement: Complainant was aggressive and disruptive
+
+2. Customer (Independent Witness)
+   Type: Neutral
+   Bias: Minimal
+   Key Statement: Accused escalated situation physically
+
+--------------------------------------------------
+Prosecution Theory:
+The accused intentionally used physical force against the complainant without sufficient justification, causing injury.
+
+--------------------------------------------------
+Defense Theory:
+The accused acted in self-defense while trying to control a disruptive and aggressive customer to prevent damage to property and maintain safety.
+
+--------------------------------------------------
+Legal Issues:
+
+1. Whether the accused voluntarily caused hurt under Indian criminal law.
+2. Whether the force used by the accused was necessary and proportional.
+3. Whether the accused’s actions fall under the right of private defense.
+4. Reliability and bias of conflicting witness statements.
+5. Admissibility and interpretation of CCTV evidence under evidence law.
+
+--------------------------------------------------
+Timeline:
+
+8:00 PM – Complainant enters store  
+8:10 PM – Dispute begins over refund  
+8:15 PM – Argument escalates into physical altercation  
+8:20 PM – Staff intervene  
+8:30 PM – Complainant leaves and later seeks medical attention  
+
+--------------------------------------------------
+Contradictions (Implicit):
+
+- Who initiated physical aggression  
+- Whether complainant posed a real threat  
+- Whether accused used excessive force  
+- Reliability of employee vs customer witness  
+
+--------------------------------------------------
+Missing Information:
+
+- No clear audio from CCTV  
+- No injury report for accused  
+- No police complaint timing clarity  
+
+--------------------------------------------------
+Desired Simulation:
+Run as an Indian criminal law courtroom simulation under Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita, and Bharatiya Sakshya Adhiniyam.
+
+--------------------------------------------------
+END OF DOCUMENT
